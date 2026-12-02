@@ -1,0 +1,10 @@
+numbers = [10, 20, 30, 40, 50]
+
+search = int(input("Enter a number to search: "))
+
+for i in range(len(numbers)):
+    if numbers[i] == search:
+        print("The element is present at index", i)
+        break
+else:
+    print("The element is not present in the list.")
