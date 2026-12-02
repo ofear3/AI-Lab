@@ -1,0 +1,13 @@
+numbers = [15, -3, 8, 45, 23, -1, 5, 60, 12, 2, 120]
+
+count = len(numbers)
+
+print("The list is:", numbers)
+print("Number of elements =", count)
+
+count = 0
+
+for val in numbers:
+    count = count + 1
+
+print("Number of elements =", count)
