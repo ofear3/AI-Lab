@@ -16,3 +16,22 @@ print("Second list:", list2)
 
 print("\nUnion =", union_res)
 print("Intersection =", intersection_res)
+
+
+
+# Manual intersection and union
+man_int = []
+for num in list1:
+    if num in list2 and num not in man_int:
+        man_int.append(num)
+
+man_union = []
+for num in list1 + list2:
+    if num not in man_union:
+        man_union.append(num)
+
+print("\nIntersection =", man_int)
+print("Union =", man_union)
+
+
+
