@@ -1,5 +1,6 @@
 n = 4
-queens = [-1] * n  
+queens = [-1] * n
+total_solutions = 0
 
 
 def place(board, row, col):
@@ -16,13 +17,16 @@ def place(board, row, col):
 
 
 def nqueens(row):
+    global total_solutions
     for col in range(n):
-        if place(queens, row, col):  
+        if place(queens, row, col):
             queens[row] = col
             if row == n - 1:
+                total_solutions += 1
                 print(queens)
             else:
-                nqueens(row + 1)  
+                nqueens(row + 1)
 
 
 nqueens(0)
+print("Total solutions:", total_solutions)
