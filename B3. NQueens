@@ -1,0 +1,28 @@
+n = 4
+queens = [-1] * n  
+
+
+def place(board, row, col):
+    for prev_row in range(row):
+        prev_col = board[prev_row]
+
+        if prev_col == col:
+            return False
+
+        if abs(prev_row - row) == abs(prev_col - col):
+            return False
+
+    return True
+
+
+def nqueens(row):
+    for col in range(n):
+        if place(queens, row, col):  
+            queens[row] = col
+            if row == n - 1:
+                print(queens)
+            else:
+                nqueens(row + 1)  
+
+
+nqueens(0)
